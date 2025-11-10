@@ -1,4 +1,4 @@
-# Initial setup: Run the command `docker compose run --rm fitbit-fetch-data` and enter a valie fitbit refresh token
+# Initial setup: Run the command `docker compose run --rm fitbit-fetch-data` and enter a valid fitbit refresh token
 # make sure the mapped logs and tokens folders exists and owned by 1000 uid, otherwise you may get permission denied error. 
 # Check for successful API calls and then exit out with ctrl + c
 # Then run docker compose up -d to launch the full stack
